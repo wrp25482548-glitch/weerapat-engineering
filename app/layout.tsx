@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Weerapat Engineering",
-  description: "แพลตฟอร์มเรียนรู้วิศวกรรมและระบบจัดการคอร์ส",
+  title: "Weerapat Learning",
+  description: "แพลตฟอร์มเรียนรู้และพัฒนาทักษะออนไลน์",
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",
